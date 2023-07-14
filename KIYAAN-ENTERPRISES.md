@@ -1,0 +1,5 @@
+# KIYAAN ENTERPRISES - Fabcon modular switch and socket
+
+When it comes to electric goods, Kiyaan Enterprises is the go-to destination for superior LED products. Experience the brilliance of FABCON, their renowned brand, and embrace the future of lighting technology with Kiyaan Enterprises. Kiyaan Enterprises, the trusted name in the realm of electric goods, specializes in offering a wide range of cutting-edge LED products. With a focus on quality and innovation, they cater to diverse lighting needs with utmost precision. Their extensive collection features an array of remarkable options, including LED [**Concealed lights**](https://kiyaanenterprises.com/), LED surface lights, mounted cylindrical lights, spotlights, and LED panels.************
+
+![](https://www.expatriates.com/img/53766183.1.jpg)
