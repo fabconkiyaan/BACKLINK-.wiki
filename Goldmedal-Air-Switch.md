@@ -1,0 +1,4 @@
+# Features and functionalities of the Goldmedal Air Switch
+Goldmedal is a brand that offers a wide range of electrical products, including the [Goldmedal Air Switch](https://kiyaanenterprises.com/). However, I do not have specific information on this particular product beyond that date. An air switch is a type of remote control mechanism used to operate electrical devices wirelessly. It works by utilizing air pressure to trigger the switch, hence the name "[air switch](https://kiyaanenterprises.com/)." These switches are usually employed in scenarios where traditional wired switches are not practical or when you want to control an electrical appliance from a distance without the need for physical wiring.
+
+![](https://kiyaanenterprises.com/wp-content/uploads/2023/07/Online-Store-Promo-Website-Banner-1-1024x576.jpg)
